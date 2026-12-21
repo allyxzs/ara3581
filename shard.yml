@@ -1,0 +1,10 @@
+name: ara3581
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Printing & Photo Books Light Calculator — works the light for prints: exposure value, ISO stops and equivalent aperture/shutter pairs (ARA 3581, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3581:
+    main: src/main.cr
